@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+}
+nav{
+    background-color: black;
+    display: flex;
+    flex-flow: row wrap;
+    height: 7%;
+    width: 100%;
+    color: white;
+    padding: 10px;
+}
+ul{
+    display: flex;
+    gap:50px;
+    list-style: none;
+}
+ul li:last-child{
+    color: white;
+    position: absolute;
+    right: 0;
+    padding-right: 10px;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+}
+.band_img{
+    min-height:650px;
+    width: 100%;
+    display: flex;
+    color: white;
+    justify-content: flex-end;
+    background: url(../images/image2.jpg) no-repeat;
+    background-size: cover;
+    text-align: center;
+    flex-flow:column ;
+}
+.band_img p{
+    line-height: 3;
+    font-weight: bold;
+}
+.the_band{
+    margin-top: 60px;
+    display: flex;
+    text-align: center;
+    flex-flow: column;
+    height: 20%;
+    width: 100%;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+.band_txt h2{
+    margin-bottom:20px ;
+}
+.band_txt p{
+    color: rgb(128, 126, 126);
+    margin-bottom: 20px;
+}
+.band_img span{
+    text-align: left;
+}
+.imgs{
+    margin-top:80px ;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 15px;
+    justify-content: center;
+    text-align: center;
+}
+.imgs img{
+    width: 70%;
+    border-radius: 5px;
+}
+.tour_dates{
+    margin-top: 60px;
+    background-color: black;
+    display: flex;
+    flex-flow: column wrap;
+    text-align: center;
+    height: 30%;
+    width: 100%;
+    padding-left: 15%;
+    padding-right: 15%;
+    justify-content: center;
+}
+.top_txt{
+    color: white;
+    margin-top: 80px;
+    line-height: 3;
+}
+.top_txt p{
+    color: rgb(128, 126, 126);
+}
+.month{
+    background-color: white;
+    display: flex;
+    flex-flow: column wrap;
+    text-align: left;
+    height: 20%;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 5%;
+}
+.month p{
+    border-bottom: 1px solid grey;
+    padding: 10px;
+}
+.month span{
+    background-color: red;
+    margin-left: 20px;
+    color: white;
+    padding: 5px;
+}
+.tickets{
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    height: 100%;
+    justify-content: space-between;
+    margin-bottom: 7%;
+    background-color: black;  
+}
+.card{
+    background-color: white;
+    text-align: left;
+    width: 30%;
+    height: 100%;
+    flex-flow: wrap;
+}
+.card img{
+    width:100%;
+}
+.card h3{
+    margin: 10px;
+}
+.card p{
+    color: rgb(128, 126, 126);
+    margin-bottom:10px ;
+    margin-left: 10px;
+}
+.card span{
+    margin-bottom:10px ;
+    margin-left: 10px;
+}
+.card button{
+    display: block;
+    width: 40%;
+    background-color: black;
+    color: white;
+    padding: 7px;
+    margin: 10px;
+    border: 0;
+}
+.contact{
+    margin:auto;
+    display: flex;
+    flex-flow:wrap ;
+    text-align: center;
+    width: 100%;
+    padding-left: 15%;
+    padding-right: 15%;
+    margin-bottom: 80px;
+}
+.cantact_txt{
+    display: flex;
+    flex-flow:column wrap ;
+    width: 80%;
+    justify-content: center;
+    margin: auto;
+    gap: 30px;
+}
+.cantact_txt h2{
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+.cantact_txt p{
+    color: rgb(128, 126, 126);
+    margin-bottom: 80px;
+}
+.contact_info{
+    display: flex;
+    gap: 10px;
+    flex-flow: column wrap;
+    width: 50%;
+    text-align: left;
+    justify-content: flex-start;
+}
+.contact_info i{
+    margin-right: 9px;
+}
+form{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+    width: 40%; 
+}
+.name{
+    grid-area: 1/1/2/3;
+}
+.email{
+    grid-area: 1/3/2/5;
+}
+.message{
+    grid-area: 2/1/3/5;
+}
+.send{
+    grid-area: 3/4/4/5;
+    color: white;
+    background-color: black;
+    border: 0;
+}
+.foot_img{
+    min-height:800px;
+    width: 100%;
+    display: flex;
+    flex-flow: wrap;
+    background-size: cover;
+    text-align: center;
+    flex-flow:column ;
+    margin-bottom: 60px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+footer{
+    display: flex;
+    flex-flow: column wrap;
+    align-content: center;
+    height: 50px;
+    gap: 5px;
+    margin-bottom: 40px;
+}
+footer p{
+    color: rgb(128, 126, 126);
+}
+footer p a{
+    color: rgb(128, 126, 126);
+}
